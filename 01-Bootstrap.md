@@ -132,6 +132,6 @@ ma@deb64:~/xpenology-3.x$ grep -rl GEN3 $(find . -name '*.h' -o -name '*.c')
 ./arch/x86/include/asm/hpet.h
 ./arch/x86/include/asm/serial.h
 ./arch/x86/include/asm/mach_timer.h
-./arch/arm/mach-omap1/clock_data.c
+--./arch/arm/mach-omap1/clock_data.c--
 ./arch/arm/mach-mx5/mx51_efika.c
 ```
