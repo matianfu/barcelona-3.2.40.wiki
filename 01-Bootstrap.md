@@ -107,7 +107,7 @@ ma@deb64:~/xpenology-3.x$ grep -rl GEN3 $(find . -name '*.h' -o -name '*.c')
 ./include/linux/spi/flash.h
 ./include/linux/spi/pxa2xx_spi.h
 ./include/linux/spi/spi.h
-./include/linux/math64.h
+# ./include/linux/math64.h
 ./include/linux/mtd/blktrans.h
 ./include/linux/rcupdate.h
 ./include/linux/i2c/pxa-i2c.h
@@ -116,7 +116,7 @@ ma@deb64:~/xpenology-3.x$ grep -rl GEN3 $(find . -name '*.h' -o -name '*.c')
 ./include/linux/i2c-dev.h
 ./include/linux/tty.h
 ./include/generated/autoconf.h
-./lib/div64.c
+# ./lib/div64.c
 ./arch/x86/kernel/reboot.c
 ./arch/x86/kernel/setup.c
 ./arch/x86/kernel/hpet.c
@@ -126,12 +126,14 @@ ma@deb64:~/xpenology-3.x$ grep -rl GEN3 $(find . -name '*.h' -o -name '*.c')
 ./arch/x86/boot/compressed/misc.c
 ./arch/x86/boot/early_serial_console.c
 ./arch/x86/pci/acpi.c
-./arch/x86/mm/init_32.c
+# ./arch/x86/mm/init_32.c
 ./arch/x86/include/asm/pci.h
 ./arch/x86/include/asm/bootparam.h
 ./arch/x86/include/asm/hpet.h
 ./arch/x86/include/asm/serial.h
 ./arch/x86/include/asm/mach_timer.h
---./arch/arm/mach-omap1/clock_data.c--
-./arch/arm/mach-mx5/mx51_efika.c
+# ./arch/arm/mach-omap1/clock_data.c
+# ./arch/arm/mach-mx5/mx51_efika.c
 ```
+
+In 92 source/header files listed above, some of them are obviously irrelevant, a few others are for 32bit architecture only. They are marked and won't be used.
