@@ -139,3 +139,7 @@ ma@deb64:~/xpenology-3.x$ grep -rl GEN3 $(find . -name '*.h' -o -name '*.c')
 In 92 source/header files listed above, some of them are obviously irrelevant, a few others are for 32bit architecture only. They are marked and won't be used.
 
 Some files are clearly synology specific. Some of them may be applicable only to synology devices, others may be general optimization for all x86 machines, but we are not interested in optimization here.
+
+The most important observation is that: if we use a standard Debian kernel to boot barcelona, there IS garbage output from serial console, that is to say: the kernel can bring up the cpu but serial port drivers, either tty or uart, malfunctions. 
+
+So we try to patch them first, right after we merge CONFIG_ARCH_GEN3 & GEN3_UART Kconfig options.
