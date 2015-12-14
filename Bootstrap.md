@@ -23,4 +23,15 @@ ma@deb64:~/xpenology-3.x$ grep -r GEN3 $(find . -name Kconfig)
 ./drivers/i2c/busses/Kconfig:	depends on !ARCH_GEN3
 ./arch/x86/Kconfig:config ARCH_GEN3
 ./arch/x86/Kconfig:	depends on ARCH_GEN3
+ma@deb64:~/xpenology-3.x$ grep -r GEN3 $(find . -name Makefile)
+./kernel/Makefile:ifeq ($(CONFIG_ARCH_GEN3),y)
+./drivers/pci/Makefile:ifeq ($(CONFIG_ARCH_GEN3),y)
+./drivers/gpio/Makefile:ifeq ($(CONFIG_ARCH_GEN3), y)
+./drivers/net/Makefile:ifeq ($(CONFIG_ARCH_GEN3),y)
+./drivers/spi/Makefile:ifeq ($(CONFIG_ARCH_GEN3),y)
+./drivers/spi/Makefile:ifeq ($(CONFIG_ARCH_GEN3),y)
+./drivers/char/Makefile:ifeq ($(CONFIG_ARCH_GEN3),y)
+./arch/x86/kernel/Makefile:ifeq ($(CONFIG_ARCH_GEN3),y)
+./arch/x86/pci/Makefile:obj-$(CONFIG_ARCH_GEN3)         += intel_media_proc_gen3.o
+./arch/x86/Makefile:ifeq ($(CONFIG_ARCH_GEN3),y)
 ```
