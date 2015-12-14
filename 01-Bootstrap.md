@@ -137,3 +137,5 @@ ma@deb64:~/xpenology-3.x$ grep -rl GEN3 $(find . -name '*.h' -o -name '*.c')
 ```
 
 In 92 source/header files listed above, some of them are obviously irrelevant, a few others are for 32bit architecture only. They are marked and won't be used.
+
+Some files are clearly synology specific. Some of them may be applicable only to synology devices, others may be general optimization for all x86 machines, but we are not interested in optimization here.
