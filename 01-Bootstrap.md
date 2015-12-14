@@ -39,7 +39,7 @@ ma@deb64:~/xpenology-3.x$ grep -r GEN3 $(find . -name Makefile)
 ./arch/x86/pci/Makefile:obj-$(CONFIG_ARCH_GEN3)         += intel_media_proc_gen3.o
 ./arch/x86/Makefile:ifeq ($(CONFIG_ARCH_GEN3),y)
 ```
-**.h/.c**
+**.h .c**
 ```
 ma@deb64:~/xpenology-3.x$ grep -rl GEN3 $(find . -name '*.h' -o -name '*.c')
 ./kernel/irq/chip.c
